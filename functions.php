@@ -201,10 +201,7 @@ add_action( 'pre_get_posts', 'change_posts_per_page' );
 
 function template_directory() {
   // テンプレートディレクトリの絶対パスを出力するショートコード
-	ob_start();
-	bloginfo('template_directory');
-	$td .= ob_get_clean();
-	return $td;
+	return get_template_directory_uri();
 }
 // tdの部分が呼び出し時のショートコードの名前
 add_shortcode('td', 'template_directory');
