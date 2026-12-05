@@ -23,7 +23,7 @@
               $args = array(
                 'class' => 'p-blog-dt__header__author-img',
                 );
-              echo get_avatar($blogusers[0]->user_email, 32, $default, $alt, $args); 
+              echo get_avatar($blogusers[0]->user_email, 32, '', '', $args); 
             ?></a>
             <div class="p-blog-dt__header__txt">
               <a href="<?php echo $blogusers[0]->user_url ?>" class="p-blog-dt__header__author-name mb8"><?php echo $blogusers[0]->display_name; ?></a>
@@ -54,7 +54,7 @@
               $args = array(
                 'class' => 'p-writer__author-img',
                 );
-              echo get_avatar($blogusers[0]->user_email, 56, $default, $alt, $args); 
+              echo get_avatar($blogusers[0]->user_email, 56, '', '', $args); 
             ?></a>
             <div class="p-writer__txt">
               <div class="p-writer__title">この記事を書いた人</div>
