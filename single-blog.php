@@ -74,7 +74,6 @@
             <li class="p-blog-ctl__pager__left">
             <?php
               $prevThumbnail = get_the_post_thumbnail($prevPost->ID, array(113,60) ); //サムネイル取得
-              echo $prevthumbnail;
               previous_post_link( '%link', '<div class="p-blog-ctl__pager__title">%title</div>'.$prevThumbnail ); //出力
             ?>
             </li>
@@ -88,7 +87,6 @@
             <li class="p-blog-ctl__pager__right">
               <?php
                 $nextThumbnail = get_the_post_thumbnail($nextPost->ID, array(113,60) ); //サムネイル取得
-                echo $nextthumbnail;
                 next_post_link( '%link', $nextThumbnail.'<div class="p-blog-ctl__pager__title">%title</div>' ); //出力
               ?>
             </li>
